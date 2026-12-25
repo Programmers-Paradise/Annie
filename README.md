@@ -1,11 +1,5 @@
 # rust-annie
 
-[![PyPI](https://img.shields.io/pypi/v/rust-annie.svg)](https://pypi.org/project/rust-annie)
-[![Python versions](https://img.shields.io/pypi/pyversions/rust-annie.svg)](https://pypi.org/project/rust-annie)
-[![CI](https://github.com/Programmers-Paradise/Annie/actions/workflows/ci.yml/badge.svg)](https://github.com/Programmers-Paradise/Annie/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
-[![Downloads](https://static.pepy.tech/badge/rust-annie)](https://pepy.tech/projects/rust-annie)
-
 **rust-annie** is a Python library for exact and approximate *k*-nearest-neighbour
 search, implemented in Rust. It provides:
 
